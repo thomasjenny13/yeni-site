@@ -113,6 +113,12 @@ Page `revisions.html` : un quiz « clique la région » (districts / communes)
 - La liste des cantons proposés est le tableau `CANTONS` en tête de
   `assets/js/revisions.js` (`{id, nom}`, `id` = nom du fichier .json).
   Déjà en place : Valais, Fribourg.
+- Les villes (tableau `VILLES`) suivent le même principe avec des lignes :
+  `assets/data/rues-<ville>.json`, `{ titre, source, bounds,
+  rues:{regions:[{name,coords}], bounds}, ponts:{…} }`, où `coords` est un MultiLineString GeoJSON (longitude, latitude).
+  `reperes:[{nom,pos}]` pose des noms de lieux pour s'orienter.
+  Tracés OpenStreetMap (licence ODbL, à créditer), extraits d'Overture Maps.
+  Pour ajouter ou retirer une rue, modifier sa ligne dans `regions`.
 - Le matériel de préparation (PNG, PSD des cartes) est dans
   `content/revisions/` — **gitignoré** comme tout `content/`.
 - Pour régénérer `valais.json` depuis un GeoJSON swissBOUNDARIES3D :

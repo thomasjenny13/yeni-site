@@ -769,6 +769,7 @@ body.revise-page .tree-scroll{ display: none; }
 .pick-sec h2{ margin: 0 0 .5rem; }
 .pick-sub{ color: var(--ink-body); margin: 0; }
 .pick-grid{ display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.pick-grid + .pick-sub{ margin-top: 2rem; }
 .pick-item{
   border: 1px solid var(--box); background: var(--paper); color: var(--ink);
   font: inherit; font-weight: 700;
@@ -826,7 +827,7 @@ body.revise-page .tree-scroll{ display: none; }
 #map{ position: absolute; inset: 0; }
 
 /* noms posés sur la carte : ne captent ni le glisser ni les clics */
-.map-label, .all-label, .ctx-voisin{
+.map-label, .all-label, .ctx-voisin, .ctx-repere{
   font-family: var(--font); color: var(--ink); white-space: nowrap;
   pointer-events: none;
   paint-order: stroke; -webkit-text-stroke: 3px var(--paper);
@@ -838,6 +839,8 @@ body.revise-page .tree-scroll{ display: none; }
   font-size: 11px; font-weight: 600; letter-spacing: .25em; text-transform: uppercase;
   color: color-mix(in srgb, var(--ink) 45%, transparent); -webkit-text-stroke: 0;
 }
+/* repères d'une ville (gare, cathédrale…) pour s'orienter */
+.ctx-repere{ font-size: 12px; font-weight: 500; font-style: italic; }
 .map-zoom button.on{ background: var(--box); color: var(--paper); }
 
 .map-zoom{
